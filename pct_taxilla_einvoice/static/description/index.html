@@ -44,13 +44,6 @@
 <div class="alert alert-warning" style="margin-top:20px;"><b>Before you install:</b> this app needs (1) a paid <b>PCT Subscription Key</b> from Perfonec and (2) your own <b>Taxilla</b> account credentials. It sends data to external servers, described under "External services and your data" below. Nothing can be sent or received without a valid key.</div>
 <h2 style="color:#723169;font-weight:700;margin-top:48px;margin-bottom:16px;">Requirements</h2>
 <ul style="color:#5b6777;font-size:16px;line-height:1.9;"><li>Odoo 18.0 with Invoicing / Accounting and the UAE localisation (<code>l10n_ae</code>).</li><li>Odoo.sh or on-premise. Third-party apps cannot be installed on Odoo Online.</li><li>Outbound HTTPS access from your Odoo server.</li><li>A PCT Subscription Key and Taxilla credentials.</li></ul>
-<h2 style="color:#723169;font-weight:700;margin-top:48px;margin-bottom:16px;">External services and your data</h2>
-<p style="color:#5b6777;">Document validation, XML generation and parsing, and the calls to Taxilla run on Perfonec servers, not inside your Odoo.</p>
-<table class="table table-bordered"><thead><tr><th>Destination</th><th>What is sent</th></tr></thead><tbody>
-<tr><td><code>odooesyncdb.perfonec.net</code></td><td>Subscription key, Taxilla Client ID and <b>Client Secret</b>, company tax settings, and document data: party names, addresses, contacts, tax and legal identifiers (including Emirates ID or passport number where filled in), lines, amounts and bank details.</td></tr>
-<tr><td><code>sales.perfonec.net</code></td><td>Subscription key, Client ID, document direction, count and reference.</td></tr>
-</tbody></table>
-<p style="color:#5b6777;">Each document sent uses one outgoing credit and each vendor bill created uses one incoming credit. Credits for failed operations are returned on a best-effort basis.</p>
 <h2 style="color:#723169;font-weight:700;margin-top:48px;margin-bottom:16px;">Contact us</h2>
 <img src="highlights.png" alt="Partner with approved ASP, linking with FTA portal, over 5-Corner Peppol Network, 12-month subscriptions" class="img img-fluid" style=""/>
 <div class="text-center" style="border-top:8px solid #723169;padding-top:20px;margin-top:20px;color:#4b2a47;font-size:16px;"><p><a href="mailto:sales@perfonec.com" style="color:#723169;font-weight:700;">sales@perfonec.com</a> &nbsp;|&nbsp; WhatsApp +971 56 408 5594 &nbsp;|&nbsp; Phone +971 4 386 6199</p><p>Manama Street, Dubai, UAE &nbsp;|&nbsp; www.perfonec.com</p><p><small>Perfonec Computers LLC. Taxilla, Peppol and Odoo are trademarks of their respective owners. Screenshots use demonstration data.</small></p></div>
