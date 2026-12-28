@@ -5,7 +5,7 @@
     'version': '18.0.4.1.1',
     'category': 'Accounting/Localizations/Electronic Invoice',
     'summary': 'Submit UAE PINT (Peppol) e-invoices and credit notes to the Taxilla Access Point. '
-               'UAE E-Invoice | UAE E Invoice addon | E Invoice add-on | E Invoice UAE | '
+               'UAE E-Invoice | UAE E Invoice addon | E Invoice add-on | E Invoice UAE | UAE EInvoice |'
                'E-Invoicing in UAE | E-Invoicing UAE | E Invoicing UAE | E Invoicing FTA | '
                'E Invoice FTA | FTA E Invoice | PINT AE',
     'description': """
