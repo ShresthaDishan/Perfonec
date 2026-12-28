@@ -44,7 +44,7 @@ sent to Perfonec servers, which build the XML and call Taxilla.
         ],
     },
     'post_init_hook': 'post_init_hook',
-    'images': ['static/description/banner_screenshot.png'],
+    'images': ['static/description/banner_screenshot.gif'],
     'installable': True,
     'application': False,
     'auto_install': False,
