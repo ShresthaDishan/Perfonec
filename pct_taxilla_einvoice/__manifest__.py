@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Part of Perfonec. See LICENSE file for full copyright and licensing details.
 {
-    'name': 'UAE e-Invoicing (Peppol PINT AE) - Taxilla Connector',
+    'name': 'Odoo E-Invoice Add on Module - OESYNC - for  Community and Enterprise by Perfonec Computers - UAE E-Invoicing 2027',
     'version': '18.0.4.1.0',
     'category': 'Accounting/Localizations/Electronic Invoice',
     'summary': 'Submit UAE PINT (Peppol) e-invoices and credit notes to the Taxilla Access Point',
